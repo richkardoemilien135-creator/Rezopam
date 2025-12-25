@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezopam - Gade & Touche</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-app-pub-3439626266130706" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; padding-bottom: 70px; }
+        header { background: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid #ddd; }
+        header h1 { color: #1877f2; font-size: 24px; font-weight: 800; }
+        .wallet-pill { background: #e7f3ff; color: #1877f2; padding: 8px 15px; border-radius: 20px; font-weight: bold; }
+        .post { background: white; margin-bottom: 10px; border-bottom: 1px solid #ddd; }
+        .post-header { padding: 12px; display: flex; align-items: center; gap: 10px; }
+        .video-container { width: 100%; background: black; }
+        video { width: 100%; max-height: 450px; }
+        .post-actions { padding: 10px; display: flex; justify-content: space-around; border-top: 1px solid #f0f2f5; }
+        .action-btn { background: none; border: none; color: #65676b; font-weight: 600; cursor: pointer; }
+        /* ESPAS PIBLISITE */
+        .ad-slot { background: #fff; margin: 10px 0; padding: 10px; text-align: center; border-top: 1px solid #eee; border-bottom: 1px solid #eee; }
+        .ad-label { font-size: 10px; color: #aaa; margin-bottom: 5px; display: block; }
+        nav { position: fixed; bottom: 0; width: 100%; background: white; display: flex; justify-content: space-around; padding: 15px 0; border-top: 1px solid #ddd; }
+        nav i { font-size: 22px; color: #65676b; }
+        .active { color: #1877f2; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rezopam</h1>
+        <div class="wallet-pill">💰 $<span id="balance">0.00</span></div>
+    </header>
+
+    <div id="feed">
+        <div class="post">
+            <div class="post-header">
+                <div style="width:40px; height:40px; background:#1877f2; border-radius:50%;"></div>
+                <div><b>Rezopam Media</b><br><small>Sponsored</small></div>
+            </div>
+            <div class="video-container">
+                <video controls loop muted autoplay src="https://v.ft-static.com/video/472859187/preview.mp4"></video>
+            </div>
+            <div class="post-actions">
+                <button class="action-btn" onclick="earn()"><i class="fas fa-play"></i> Gade & Fè Kòb</button>
+            </div>
+        </div>
+
+        <div class="ad-slot">
+            <span class="ad-label">REKLAM</span>
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-app-pub-3439626266130706"
+                 data-ad-slot="7967954425"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="post">
+            <div class="post-header">
+                <div style="width:40px; height:40px; background:#ffca28; border-radius:50%;"></div>
+                <div><b>Mondyal TV</b><br><small>Public</small></div>
+            </div>
+            <div class="video-container">
+                <video controls loop muted autoplay src="https://www.w3schools.com/html/mov_bbb.mp4"></video>
+            </div>
+            <div class="post-actions">
+                <button class="action-btn" onclick="earn()"><i class="fas fa-play"></i> Gade & Fè Kòb</button>
+            </div>
+        </div>
+    </div>
+
+    <nav>
+        <i class="fas fa-home active"></i>
+        <i class="fas fa-search"></i>
+        <i class="fas fa-plus-circle"></i>
+        <i class="fas fa-wallet"></i>
+    </nav>
+
+    <script>
+        let balance = 0;
+        function earn() {
+            balance += 0.05;
+            document.getElementById('balance').innerText = balance.toFixed(2);
+            alert("Bravo! Ou fè $0.05");
+        }
+    </script>
+</body>
+</html>
